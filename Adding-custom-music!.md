@@ -60,17 +60,28 @@ This guide will walk you through the steps to add custom music to Dungeon Dodge 
   Ensure `<GENRE>` is in uppercase and corresponds to the genre name. Replace `<genre>` and `<musicName>` with the appropriate values.
 
 #### Example
-To add a song named **Banana** to the **Fruits** genre:
+To add songs to the **Fruits** genre:
 
 - In `Genre.java`, add:
   ```java
   FRUITS(
-      Identifier.of("dungeondodgeplus", "music.fruits.banana")
+      Identifier.of("dungeondodgeplus", "music.fruits.apple"),
+      Identifier.of("dungeondodgeplus", "music.fruits.banana"),
+      Identifier.of("dungeondodgeplus", "music.fruits.cherry")
   ),
   ```
 
 - In `sounds.json`, add:
   ```json
+  "music.fruits.apple": {
+      "subtitle": "dungeondodgeplus:music.fruits.apple.subtitle",
+      "sounds": [
+        {
+          "name": "dungeondodgeplus:music/fruits/apple",
+          "stream": true
+        }
+      ]
+  },
   "music.fruits.banana": {
       "subtitle": "dungeondodgeplus:music.fruits.banana.subtitle",
       "sounds": [
@@ -79,7 +90,23 @@ To add a song named **Banana** to the **Fruits** genre:
           "stream": true
         }
       ]
+  },
+  "music.fruits.cherry": {
+      "subtitle": "dungeondodgeplus:music.fruits.cherry.subtitle",
+      "sounds": [
+        {
+          "name": "dungeondodgeplus:music/fruits/cherry",
+          "stream": true
+        }
+      ]
   }
+  ```
+
+- In `en_us.json`, add:
+  ```json
+  "dungeondodgeplus:music.fruits.apple.subtitle": "Apple started playing...",
+  "dungeondodgeplus:music.fruits.banana.subtitle": "Banana started playing...",
+  "dungeondodgeplus:music.fruits.cherry.subtitle": "Cherry started playing..."
   ```
 
 ### 3. Activate the Music
@@ -116,20 +143,38 @@ To add a song named **Banana** to the **Fruits** genre:
 
 ## Example Workflow
 
-To add a song called **Banana** to the **Fruits** genre:
+To add songs **Apple**, **Banana**, and **Cherry** to the **Fruits** genre:
 
-1. Add `banana.ogg` to:
+1. Add `apple.ogg`, `banana.ogg`, and `cherry.ogg` to:
    ```
    src/main/resources/assets/dungeondodgeplus/sounds/music/fruits
    ```
 
 2. Update `sounds.json`:
    ```json
+   "music.fruits.apple": {
+       "subtitle": "dungeondodgeplus:music.fruits.apple.subtitle",
+       "sounds": [
+         {
+           "name": "dungeondodgeplus:music/fruits/apple",
+           "stream": true
+         }
+       ]
+   },
    "music.fruits.banana": {
        "subtitle": "dungeondodgeplus:music.fruits.banana.subtitle",
        "sounds": [
          {
            "name": "dungeondodgeplus:music/fruits/banana",
+           "stream": true
+         }
+       ]
+   },
+   "music.fruits.cherry": {
+       "subtitle": "dungeondodgeplus:music.fruits.cherry.subtitle",
+       "sounds": [
+         {
+           "name": "dungeondodgeplus:music/fruits/cherry",
            "stream": true
          }
        ]
@@ -139,7 +184,9 @@ To add a song called **Banana** to the **Fruits** genre:
 3. In `Genre.java`, add:
    ```java
    FRUITS(
-       Identifier.of("dungeondodgeplus", "music.fruits.banana")
+       Identifier.of("dungeondodgeplus", "music.fruits.apple"),
+       Identifier.of("dungeondodgeplus", "music.fruits.banana"),
+       Identifier.of("dungeondodgeplus", "music.fruits.cherry")
    ),
    ```
 
@@ -150,7 +197,9 @@ To add a song called **Banana** to the **Fruits** genre:
 
 5. In `en_us.json`, add:
    ```json
-   "dungeondodgeplus:music.fruits.banana.subtitle": "Banana started playing..."
+   "dungeondodgeplus:music.fruits.apple.subtitle": "Apple started playing...",
+   "dungeondodgeplus:music.fruits.banana.subtitle": "Banana started playing...",
+   "dungeondodgeplus:music.fruits.cherry.subtitle": "Cherry started playing..."
    ```
 
 ---
