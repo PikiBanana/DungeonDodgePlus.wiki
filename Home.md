@@ -20,4 +20,6 @@
 ## Guides:
 
 * To add custom music check out this [page](https://github.com/PikiBanana/DungeonDodgePlus/wiki/Adding-custom-music!)
+* To update the enchantments list check out this [page](https://github.com/PikiBanana/DungeonDodgePlus/wiki/Updating-the-Enchantments-List)
+
 ---
