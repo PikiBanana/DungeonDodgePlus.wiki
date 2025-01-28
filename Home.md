@@ -11,10 +11,12 @@
    - Guide: [How to Fork a GitHub Repository](https://www.freecodecamp.org/news/how-to-fork-a-github-repository/)
 
 2. **Java IDE & JDK**
-   - Guide: [Intellij IDEA Installation Guide](https://www.jetbrains.com/help/idea/installation-guide.html) *install the community edition*
-   - For the latest mod version you will need a JDK 21.
+   - I would recommend following this [guide](https://docs.fabricmc.net/develop/getting-started/setting-up-a-development-environment) by the fabric team.
 
-
+3. **Extra Information**
+   - [Introduction to Modding](https://docs.fabricmc.net/develop/getting-started/introduction-to-fabric-and-modding)
+   - [Launching the Game](https://docs.fabricmc.net/develop/getting-started/launching-the-game)
+   - For extra information you can always ask in the [discord](https://discord.com/invite/WcpuRfTfEZ) server!
 ---
 
 ## Guides:
