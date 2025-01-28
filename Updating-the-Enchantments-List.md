@@ -41,10 +41,10 @@ The enchantments file uses JSON format. Each entry is written as:
 
 #### Example
 
-To add an enchantment named `showcase_for_wiki` with a maximum level of `V`:
+To add an enchantment named `cat_slayer` with a maximum level of `X`:
 
 ```json
-"showcase_for_wiki": "V"
+"cat_slayer": "X"
 ```
 
 ---
