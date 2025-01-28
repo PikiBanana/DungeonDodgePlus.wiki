@@ -55,7 +55,7 @@ To add an enchantment named `cat_slayer` with a maximum level of `X`:
 
 ![image](https://github.com/user-attachments/assets/21d30ac4-09d2-4a4c-bf88-c5840dc928af)
 
-2. Write a short, descriptive commit message explaining your changes (e.g., “Added showcase\_for\_wiki enchantment”).
+2. Write a short, descriptive commit message explaining your changes (e.g., “Added cat\_slayer enchantment”).
 3. If desired, provide more details in the extended description box.
 
 ![image](https://github.com/user-attachments/assets/44504732-16ec-42e2-8c2f-7d2cb15fbad1)
