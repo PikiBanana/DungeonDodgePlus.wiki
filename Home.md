@@ -16,6 +16,7 @@
 3. **Extra Information**
    - [Introduction to Modding](https://docs.fabricmc.net/develop/getting-started/introduction-to-fabric-and-modding)
    - [Launching the Game](https://docs.fabricmc.net/develop/getting-started/launching-the-game)
+   - [Building the Jar](https://www.youtube.com/watch?v=5YmUIDY7dm8) This video should work in the latest version even if its for 1.18.2.
    - For extra information you can always ask in the [discord](https://discord.com/invite/WcpuRfTfEZ) server!
 ---
 
