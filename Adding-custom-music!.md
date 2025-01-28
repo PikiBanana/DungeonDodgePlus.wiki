@@ -204,4 +204,4 @@ To add songs **Apple**, **Banana**, and **Cherry** to the **Fruits** genre:
 
 ---
 
-You’re all set! Test your changes to ensure the music plays and subtitles display correctly.
+You’re all set! Check the [Extra Information](https://github.com/PikiBanana/DungeonDodgePlus/wiki#prerequisites) on how to build the jar file!
